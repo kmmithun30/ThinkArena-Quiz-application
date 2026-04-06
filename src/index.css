@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  /* Default to Dark Mode since it's premium */
+  --bg-primary: #08060d;
+  --bg-secondary: #130e1a;
+  --bg-tertiary: #1c1527;
+  
+  --text-primary: #f8f6fc;
+  --text-secondary: #a395b6;
+  
+  --accent-violet: #8e2de2;
+  --accent-violet-light: #b05bff;
+  --accent-violet-glow: rgba(142, 45, 226, 0.4);
+  
+  --accent-maroon: #800020;
+  --accent-maroon-light: #c21841;
+  --accent-maroon-glow: rgba(128, 0, 32, 0.4);
+  
+  --accent-success: #10b981;
+  --accent-success-glow: rgba(16, 185, 129, 0.4);
+  
+  --font-main: 'Outfit', system-ui, sans-serif;
+}
+
+[data-theme='light'] {
+  --bg-primary: #f8f6fc;
+  --bg-secondary: #ebe4f2;
+  --bg-tertiary: #dfd5e8;
+  
+  --text-primary: #08060d;
+  --text-secondary: #4a3e5c;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-main);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  transition: background 0.3s ease, color 0.3s ease;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+button {
+  font-family: var(--font-main);
+  cursor: pointer;
+  border: none;
+  background: none;
+  outline: none;
+}

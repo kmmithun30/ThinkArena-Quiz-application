@@ -1,0 +1,124 @@
+.setup-container {
+  position: fixed;
+  inset: 0;
+  background: var(--bg-primary);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 500;
+  padding: 1.5rem;
+  animation: fadeIn 0.5s ease;
+}
+
+.setup-card {
+  background: var(--bg-secondary);
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 28px;
+  padding: 3rem 2.5rem;
+  width: 100%;
+  max-width: 520px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+}
+
+.setup-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--accent-violet), var(--accent-maroon));
+}
+
+.setup-title {
+  font-size: 2.6rem;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.setup-title span {
+  background: linear-gradient(135deg, var(--accent-violet-light), var(--accent-maroon-light));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.setup-subtitle {
+  font-size: 1rem;
+  letter-spacing: 3px;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.setup-desc {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.setup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.setup-input {
+  font-family: var(--font-main);
+  font-size: 1.2rem;
+  font-weight: 600;
+  background: var(--bg-tertiary);
+  border: 2px solid var(--bg-tertiary);
+  border-radius: 14px;
+  color: var(--text-primary);
+  padding: 1rem 1.25rem;
+  outline: none;
+  text-align: center;
+  transition: border-color 0.2s;
+}
+
+.setup-input:focus {
+  border-color: var(--accent-violet);
+}
+
+.setup-error {
+  color: var(--accent-maroon-light);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+/* Rank preview badges */
+.setup-badge-row {
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.5rem;
+}
+
+.rank-preview-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--rank-color, #555);
+  border-radius: 10px;
+  padding: 0.5rem 0.65rem;
+  font-size: 1.2rem;
+  box-shadow: 0 0 8px color-mix(in srgb, var(--rank-color, #555) 30%, transparent);
+}
+
+.rank-preview-name {
+  font-size: 0.62rem;
+  font-weight: 700;
+  color: var(--rank-color, #aaa);
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
